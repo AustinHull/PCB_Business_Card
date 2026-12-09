@@ -1,0 +1,25 @@
+### Footprint positions - created on 2026-11-18T22:51:16 ###
+### Printed by KiCad version 10.0.8
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val                    Package                                                     PosX       PosY       Rot  Side
+BT1       Battery_Cell_-_CR2032  Battery_Panasonic_CR2032-HFN_Horizontal_CircularHoles   130.7050  -123.9999    0.0000  top
+C1        0.1uF                  C_0201_0603Metric                                        88.5000   -86.0000   90.0000  top
+LED1      WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                       85.0000  -109.0000    0.0000  top
+LED2      WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                       93.0000  -109.0000    0.0000  top
+LED3      WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                      101.0000  -109.0000    0.0000  top
+LED4      WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                      109.0000  -109.0000    0.0000  top
+LED5      WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                       85.0000  -116.0000    0.0000  top
+LED6      WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                       93.0000  -116.1500    0.0000  top
+LED7      WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                      101.0000  -116.1500    0.0000  top
+LED8      WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                      109.0000  -116.1500    0.0000  top
+LED9      WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                       85.0000  -123.0000    0.0000  top
+LED10     WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                       93.0000  -123.0000    0.0000  top
+LED11     WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                      101.0000  -123.0000    0.0000  top
+LED12     WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                      109.0000  -123.0000    0.0000  top
+LED13     WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                       85.0000  -130.0000    0.0000  top
+LED14     WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                       93.0000  -130.0000    0.0000  top
+LED15     WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                      101.0000  -130.0000    0.0000  top
+LED16     WS2812B                LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm                      109.0000  -130.0000    0.0000  top
+U1        ATtiny1614-SS          SOIC-14_3.9x8.7mm_P1.27mm                                84.5250   -93.2700    0.0000  top
+## End

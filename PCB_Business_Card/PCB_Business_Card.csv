@@ -1,0 +1,13 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"BT1";"Battery_Panasonic_CR2032-HFN_Horizontal_CircularHoles";1;"Battery_Cell - CR2032";;;
+2;"C1, C2, C3, C4, C5, C7, C8, C9, C10, C11, C12, C13, C14, C15, C16, C17, C18";"C_0603_1608Metric";17;"0.1uF";;;
+3;"C19";"C_0603_1608Metric";1;"100uF";;;
+4;"J1";"PinHeader_1x04_P2.54mm_Vertical";1;"Conn_01x03_Pin";;;
+5;"LED1, LED2, LED3, LED4, LED5, LED6, LED7, LED8, LED9, LED10, LED11, LED12, LED13, LED14, LED15, LED16";"LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm";16;"WS2812B";;;
+6;"Q1";"SOT-23";1;"IRLML6401";;;
+7;"R1";"R_0603_1608Metric";1;"4.7k";;;
+8;"R2";"R_0603_1608Metric";1;"330";;;
+9;"R3";"R_0603_1608Metric";1;"1k";;;
+10;"R4";"R_0603_1608Metric";1;"220";;;
+11;"R5";"R_0603_1608Metric";1;"100k";;;
+12;"U1";"SOIC-14_3.9x8.7mm_P1.27mm";1;"ATtiny1614-SS";;;
