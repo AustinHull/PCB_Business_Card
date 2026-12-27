@@ -12734,6 +12734,19 @@
 		(layer "Edge.Cuts")
 		(uuid "e28edcf3-182f-418b-b1ff-c6c422470c00")
 	)
+	(gr_text "TOUCH HERE!"
+		(at 99.5 95 0)
+		(layer "F.SilkS")
+		(uuid "c2842282-5399-476f-9b7b-8fcbb5cf7218")
+		(effects
+			(font
+				(size 2 0.75)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "Software Engineer, Quality Assurance, and Electronics Experimenter"
 		(at 91 102 0)
 		(layer "F.SilkS")
